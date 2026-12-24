@@ -10,7 +10,7 @@ Tem duas versões, **1.8.9** e **1.21.11**, em **português do Brasil e inglês*
 
 ## Como usar
 
-1. Baixe o `Azykaron-1.1.exe` em [Releases](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) e abra.
+1. Baixe o `Azykaron-1.2.exe` em [Releases](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) e abra.
 2. Escolha **1.8.9** ou **1.21.11** e clique em **Instalar e jogar**.
 3. O Minecraft Launcher abre com a versão pronta. Se você usa o Prism Launcher ou o Modrinth App, clique em **Escolher launcher**.
 4. No jogo, aperte **Shift da direita** para abrir o menu.
@@ -26,17 +26,17 @@ O Windows pode mostrar um aviso na primeira vez, porque o programa não tem assi
 Quase tudo começa desligado. Você liga só o que quiser.
 
 - FPS, CPS, ping, teclas, armadura, poções, coordenadas e bússola na tela
-- Miras, hitbox, zoom e claridade
+- Miras, hitbox, círculo de alcance (hit range), zoom e claridade
 - Vida do oponente e quantos golpes faltam
 - Chat com abas, busca e filtro
 - Lista de comandos com pesquisa: digite `tnt` e aparece `/summon tnt`
 - HUD transparente, só com o texto
 - Volume separado para cada som
-- Capas, asas, chapéus e gestos, que só você vê
+- Capas, asas, chapéus, óculos, máscaras, bandanas, mochilas, bichinhos e gestos, que só você vê
 - Cor do céu, do dano e do brilho dos itens
 - Opções para deixar o jogo mais leve
 
-Na 1.21.11 também tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro e 19 mods de otimização, como Sodium e Lithium.
+Na 1.21.11 também tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro, proteção para não soltar a espada sem querer, explicação dos encantamentos, dados do cavalo, calculadora no chat e 19 mods de otimização, como Sodium e Lithium.
 
 Na 1.8.9 também tem animações antigas, 26 resoluções, contador de blocos e uma tela de vídeo com mais opções.
 
@@ -44,10 +44,12 @@ Na 1.8.9 também tem animações antigas, 26 resoluções, contador de blocos e 
 ![Menu do jogo](imagens/menu.png)
 ![Miras e rastros](imagens/miras-e-rastros.png)
 ![Vida do oponente](imagens/vida.png)
+![Círculo de alcance no chão](imagens/hit-range.png)
+![Óculos, máscaras, bandanas, mochilas e bichinhos](imagens/cosmeticos.png)
 
 ## Biblioteca de mods
 
-Dá para procurar mods, texturas e shaders do [Modrinth](https://modrinth.com) e instalar com um clique, sem sair do launcher. Também dá para atualizar, desligar ou voltar para uma versão anterior.
+Dá para procurar mods, texturas e shaders do [Modrinth](https://modrinth.com) e instalar com um clique, sem sair do launcher. A aba **Meus** junta tudo o que você instalou, para atualizar, desligar, tirar ou voltar para uma versão anterior. Se não souber por onde começar, escolha um pacote pronto: Otimização, Survival, Construção, Aparência, Sons, Aventura, Jogar com amigos ou Shaders.
 
 ![Biblioteca de mods](imagens/biblioteca.png)
 
