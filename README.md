@@ -29,6 +29,8 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - Miras, hitbox, zoom e claridade
 - Vida do oponente e quantos golpes faltam
 - Chat com abas, busca e filtro
+- Lista de comandos com pesquisa: digite `tnt` e aparece `/summon tnt`
+- HUD transparente, só com o texto
 - Volume separado para cada som
 - Capas, asas, chapéus e gestos, que só você vê
 - Cor do céu, do dano e do brilho dos itens
