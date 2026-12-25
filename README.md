@@ -8,9 +8,23 @@ Tem duas versões, **1.8.9** e **1.21.11**, em **português do Brasil e inglês*
 
 ![Launcher do Azykaron Cliente](imagens/launcher.png)
 
+## Vídeos
+
+**Natal na 1.21.11** ([ver em HD](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/natal-1.21.11.mp4))
+
+![Cosméticos de Natal na 1.21.11](videos/natal-1.21.11.gif)
+
+**Natal na 1.8.9** ([ver em HD](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/natal-1.8.9.mp4))
+
+![Cosméticos de Natal na 1.8.9](videos/natal-1.8.9.gif)
+
+**Hit range, vida do oponente e sequência de golpes** ([ver em HD](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/luta-1.21.11.mp4))
+
+![Hit range e vida do oponente na 1.21.11](videos/luta-1.21.11.gif)
+
 ## Como usar
 
-1. Baixe o `Azykaron-1.2.exe` em [Releases](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) e abra.
+1. Baixe o `Azykaron-1.3.exe` em [Releases](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) e abra.
 2. Escolha **1.8.9** ou **1.21.11** e clique em **Instalar e jogar**.
 3. O Minecraft Launcher abre com a versão pronta. Se você usa o Prism Launcher ou o Modrinth App, clique em **Escolher launcher**.
 4. No jogo, aperte **Shift da direita** para abrir o menu.
@@ -28,11 +42,13 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - FPS, CPS, ping, teclas, armadura, poções, coordenadas e bússola na tela
 - Miras, hitbox, círculo de alcance (hit range), zoom e claridade
 - Vida do oponente e quantos golpes faltam
+- Modo sem atraso: golpe, mouse e tela respondem mais rápido
 - Chat com abas, busca e filtro
 - Lista de comandos com pesquisa: digite `tnt` e aparece `/summon tnt`
 - HUD transparente, só com o texto
 - Volume separado para cada som
 - Capas, asas, chapéus, óculos, máscaras, bandanas, mochilas, bichinhos e gestos, que só você vê
+- Roupas de Natal, com um botão que veste tudo de uma vez
 - Cor do céu, do dano e do brilho dos itens
 - Opções para deixar o jogo mais leve
 

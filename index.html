@@ -24,7 +24,7 @@
   "alternateName": ["Azykaron Client", "Azykaron"],
   "applicationCategory": "GameApplication",
   "operatingSystem": "Windows 10, Windows 11",
-  "softwareVersion": "1.2.2",
+  "softwareVersion": "1.3",
   "inLanguage": ["pt-BR", "en"],
   "url": "https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/",
   "downloadUrl": "https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest",
@@ -50,7 +50,9 @@ p { margin: 0 0 16px; max-width: 62ch; }
 .botao { display: inline-block; background: var(--roxo); color: #fff; text-decoration: none; font-weight: 600; padding: 14px 26px; border-radius: 8px; }
 .botao:hover { background: #7d58ea; }
 .pequeno { font-size: .92rem; margin-top: 14px; }
-img { max-width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--linha); }
+img, video { max-width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--linha); }
+figure { margin: 0; }
+figcaption { margin-top: 10px; color: var(--fraco); }
 section { padding: 44px 0; }
 header .meio > *, .duas > * { min-width: 0; }
 .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
@@ -81,9 +83,31 @@ footer { border-top: 1px solid var(--linha); padding: 28px 0 44px; font-size: .9
 <main>
 <section>
   <div class="meio">
+    <h2>Veja no jogo</h2>
+    <p>Roupas de Natal nas duas versões. Um botão veste tudo de uma vez, e só você vê.</p>
+    <div class="duas">
+      <figure><video src="videos/natal-1.21.11.mp4" poster="videos/natal-1.21.11.jpg" width="1280" height="720" controls muted loop playsinline preload="none"></video><figcaption>Natal na 1.21.11</figcaption></figure>
+      <figure><video src="videos/natal-1.8.9.mp4" poster="videos/natal-1.8.9.jpg" width="1280" height="720" controls muted loop playsinline preload="none"></video><figcaption>Natal na 1.8.9</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="meio duas">
+    <figure><video src="videos/luta-1.21.11.mp4" poster="videos/luta-1.21.11.jpg" width="1280" height="720" controls muted loop playsinline preload="none"></video></figure>
+    <div>
+      <h2>Saiba a hora de bater</h2>
+      <p>O círculo no chão tem o tamanho do seu golpe. Ele fica verde quando dá para acertar.</p>
+      <p>A tela também mostra a vida do oponente, quantos golpes faltam e a sua sequência.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="meio">
     <h2>Como usar</h2>
     <ol>
-      <li>Baixe o <code>Azykaron-1.2.exe</code> na <a href="https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest">página de downloads</a> e abra.</li>
+      <li>Baixe o <code>Azykaron-1.3.exe</code> na <a href="https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest">página de downloads</a> e abra.</li>
       <li>Escolha a versão e clique em <strong>Instalar e jogar</strong>.</li>
       <li>O Minecraft Launcher abre com a versão pronta. Também dá para usar o Prism Launcher ou o Modrinth App.</li>
       <li>No jogo, aperte <strong>Shift da direita</strong> para abrir o menu.</li>
