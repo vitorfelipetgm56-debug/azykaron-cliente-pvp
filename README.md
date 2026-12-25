@@ -53,6 +53,10 @@ Dá para procurar mods, texturas e shaders do [Modrinth](https://modrinth.com) e
 
 ![Biblioteca de mods](imagens/biblioteca.png)
 
+## Quem está online
+
+No alto do launcher, uma luz verde mostra quantos estão com o Azykaron aberto agora. Você também é contado, por um número sorteado que muda todo dia, sem seu nome nem seu login. A contagem passa pelo HiveMQ, um serviço público de mensagens, que vê o endereço de internet de quem se conecta, como qualquer site. Para não participar, desligue **Mostrar quem está online** em *Ajustes*.
+
 ## Antes de entrar em um servidor
 
 Não tem autoclicker, mira automática, alcance maior nem raio-x.
