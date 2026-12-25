@@ -2,7 +2,7 @@
 
 O **Azykaron Cliente** é um launcher grátis de Minecraft para PC. Você escolhe a versão, ele baixa tudo e abre direto no launcher que você já usa.
 
-Tem duas versões, **1.8.9** e **1.21.11**, em **português do Brasil e inglês**.
+Tem seis versões: **1.8.9**, **1.21.11**, **26.1.2**, **26.2**, **26.3** e **26.4.1**. O jogo está em **português do Brasil e inglês**.
 
 ### [⬇ Baixar](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) · [Site](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/)
 
@@ -10,22 +10,20 @@ Tem duas versões, **1.8.9** e **1.21.11**, em **português do Brasil e inglês*
 
 ## Vídeos
 
-**Natal na 1.21.11** ([ver em HD](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/natal-1.21.11.mp4))
+**Clique para ver com som, em Full HD.**
 
-![Cosméticos de Natal na 1.21.11](videos/natal-1.21.11.gif)
+[![Apresentação da versão 1.4](videos/apresentacao.gif)](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/apresentacao.mp4)
 
-**Natal na 1.8.9** ([ver em HD](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/natal-1.8.9.mp4))
+| Natal | Luta |
+| --- | --- |
+| [![Roupas de Natal](videos/natal.gif)](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/natal.mp4) | [![Hit range e vida do oponente](videos/luta.gif)](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/luta.mp4) |
 
-![Cosméticos de Natal na 1.8.9](videos/natal-1.8.9.gif)
-
-**Hit range, vida do oponente e sequência de golpes** ([ver em HD](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/videos/luta-1.21.11.mp4))
-
-![Hit range e vida do oponente na 1.21.11](videos/luta-1.21.11.gif)
+As músicas foram feitas para o Azykaron. A do Natal é um arranjo de *Jingle Bells*, que está em domínio público.
 
 ## Como usar
 
-1. Baixe o `Azykaron-1.3.exe` em [Releases](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) e abra.
-2. Escolha **1.8.9** ou **1.21.11** e clique em **Instalar e jogar**.
+1. Baixe o `Azykaron-1.4.exe` em [Releases](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) e abra.
+2. Escolha a versão e clique em **Instalar e jogar**.
 3. O Minecraft Launcher abre com a versão pronta. Se você usa o Prism Launcher ou o Modrinth App, clique em **Escolher launcher**.
 4. No jogo, aperte **Shift da direita** para abrir o menu.
 
@@ -52,7 +50,7 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - Cor do céu, do dano e do brilho dos itens
 - Opções para deixar o jogo mais leve
 
-Na 1.21.11 também tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro, proteção para não soltar a espada sem querer, explicação dos encantamentos, dados do cavalo, calculadora no chat e 19 mods de otimização, como Sodium e Lithium.
+Da 1.21.11 em diante também tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro, proteção para não soltar a espada sem querer, explicação dos encantamentos, dados do cavalo, calculadora no chat e mods de otimização, como Sodium e Lithium.
 
 Na 1.8.9 também tem animações antigas, 26 resoluções, contador de blocos e uma tela de vídeo com mais opções.
 
