@@ -44,6 +44,9 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - FPS, CPS, ping, teclas, armadura, poções, coordenadas e bússola na tela
 - Miras, hitbox, círculo de alcance (hit range), zoom e claridade
 - Vida do oponente e quantos golpes faltam
+- Força do golpe e do arco em volta da mira, em 11 tipos
+- Sem náusea, portal roxo e susto do guardião na tela, e lava mais limpa
+- Aviso de poção acabando, fôlego em segundos e dano da queda
 - Marca de acerto na mira, de onde veio o golpe, hora do crítico, sua vida em número e placar da luta
 - Mira no F5 e no Freelook, e MouseDelayFix na 1.8.9
 - Esconder armadura: a sua, a dos outros ou as duas. Ela protege igual e só você vê assim
@@ -58,7 +61,7 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - Cor do céu, do dano e do brilho dos itens
 - Opções para deixar o jogo mais leve
 
-Da 1.21.8 em diante também tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro, proteção para não soltar a espada sem querer, explicação dos encantamentos, dados do cavalo, calculadora no chat e mods de otimização, como Sodium e Lithium.
+Da 1.21.8 em diante também dá para tirar a escuridão do Warden, e tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro, proteção para não soltar a espada sem querer, explicação dos encantamentos, dados do cavalo, calculadora no chat e mods de otimização, como Sodium e Lithium.
 
 Na 1.8.9 também tem animações antigas, 26 resoluções, contador de blocos e uma tela de vídeo com mais opções.
 
@@ -83,7 +86,7 @@ No alto do launcher, uma luz verde mostra quantos estão com o Azykaron aberto a
 
 Não tem autoclicker, mira automática, alcance maior nem raio-x.
 
-Mesmo assim, alguns servidores proíbem funções como minimapa, vida do oponente, Freelook, TNT Timer, cronômetro da pérola e mensagens automáticas. Veja as regras do servidor e desligue o que não puder.
+Mesmo assim, alguns servidores proíbem funções como minimapa, vida do oponente, visão limpa na lava e no escuro do Warden, Freelook, TNT Timer, cronômetro da pérola e mensagens automáticas. Veja as regras do servidor e desligue o que não puder.
 
 ## Deu problema?
 
