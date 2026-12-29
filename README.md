@@ -45,7 +45,8 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - Miras, hitbox, círculo de alcance (hit range), zoom e claridade
 - Vida do oponente e quantos golpes faltam
 - Marca de acerto na mira, de onde veio o golpe, hora do crítico, sua vida em número e placar da luta
-- Esconder armadura: ela protege igual, mas não aparece no boneco
+- Mira no F5 e no Freelook, e MouseDelayFix na 1.8.9
+- Esconder armadura: a sua, a dos outros ou as duas. Ela protege igual e só você vê assim
 - Limite de FPS à sua escolha, de 10 a 1000 ou sem limite
 - Modo sem atraso: golpe, mouse e tela respondem mais rápido
 - Chat com abas, busca e filtro
@@ -82,7 +83,7 @@ No alto do launcher, uma luz verde mostra quantos estão com o Azykaron aberto a
 
 Não tem autoclicker, mira automática, alcance maior nem raio-x.
 
-Mesmo assim, alguns servidores proíbem funções como minimapa, vida do oponente, olhar em volta, tempo da TNT, cronômetro da pérola e mensagens automáticas. Veja as regras do servidor e desligue o que não puder.
+Mesmo assim, alguns servidores proíbem funções como minimapa, vida do oponente, Freelook, TNT Timer, cronômetro da pérola e mensagens automáticas. Veja as regras do servidor e desligue o que não puder.
 
 ## Deu problema?
 
