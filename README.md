@@ -23,8 +23,8 @@ As músicas foram feitas para o Azykaron. A do Natal é um arranjo de *Jingle Be
 ## Como usar
 
 1. Baixe em [Releases](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) o arquivo do seu sistema:
-   - **Windows:** `Azykaron-1.5.exe`. É só abrir.
-   - **Linux:** `Azykaron-1.5-linux.tar.gz`. Extraia e abra o `azykaron.sh`.
+   - **Windows:** `Azykaron-1.6.exe`. É só abrir.
+   - **Linux:** `Azykaron-1.6-linux.tar.gz`. Extraia e abra o `azykaron.sh`.
 2. Escolha a versão e clique em **Instalar e jogar**.
 3. O Minecraft Launcher abre com a versão pronta. Se você usa o Prism Launcher ou o Modrinth App, clique em **Escolher launcher** (no Linux, **Usar em outro launcher**).
 4. No jogo, aperte **Shift da direita** para abrir o menu.
@@ -41,9 +41,11 @@ O Windows pode mostrar um aviso na primeira vez, porque o programa não tem assi
 
 Quase tudo começa desligado. Você liga só o que quiser.
 
+- Editor de HUD: arraste, aumente, mude a cor ou esconda qualquer parte da tela, até os corações e a barra de itens
 - FPS, CPS, ping, teclas, armadura, poções, coordenadas e bússola na tela
-- Miras, hitbox, círculo de alcance (hit range), zoom e claridade
-- Vida do oponente e quantos golpes faltam
+- 200 miras, com busca e favoritas
+- Hitbox, círculo de alcance (hit range), zoom e claridade
+- Vida do oponente em 18 tipos e quantos golpes faltam
 - Força do golpe e do arco em volta da mira, em 11 tipos
 - Sem náusea, portal roxo e susto do guardião na tela, e lava mais limpa
 - Aviso de poção acabando, fôlego em segundos e dano da queda
@@ -56,9 +58,10 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - Lista de comandos com pesquisa: digite `tnt` e aparece `/summon tnt`
 - HUD transparente, só com o texto
 - Volume separado para cada som
-- Capas, asas, chapéus, óculos, máscaras, bandanas, mochilas, bichinhos e gestos, que só você vê
+- Capas, asas, chapéus, óculos, máscaras, bandanas, mochilas, bichinhos e 20 gestos, que só você vê
 - Roupas de Natal, com um botão que veste tudo de uma vez
 - Cor do céu, do dano e do brilho dos itens
+- Perfis que trocam sozinhos em cada servidor
 - Opções para deixar o jogo mais leve
 
 Da 1.21.8 em diante também dá para tirar a escuridão do Warden, e tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro, proteção para não soltar a espada sem querer, explicação dos encantamentos, dados do cavalo, calculadora no chat e mods de otimização, como Sodium e Lithium.
@@ -67,7 +70,8 @@ Na 1.8.9 também tem animações antigas, 26 resoluções, contador de blocos e 
 
 ![Tela inicial](imagens/inicio.png)
 ![Menu do jogo](imagens/menu.png)
-![Miras e rastros](imagens/miras-e-rastros.png)
+![Editor de HUD](imagens/editor-hud.png)
+![As 200 miras](imagens/miras.png)
 ![Vida do oponente](imagens/vida.png)
 ![Círculo de alcance no chão](imagens/hit-range.png)
 ![Óculos, máscaras, bandanas, mochilas e bichinhos](imagens/cosmeticos.png)
