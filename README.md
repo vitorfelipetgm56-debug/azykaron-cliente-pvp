@@ -2,7 +2,7 @@
 
 O **Azykaron Cliente** é um launcher grátis de Minecraft para PC. Você escolhe a versão, ele baixa tudo e abre direto no launcher que você já usa.
 
-Tem oito versões: **1.8.9**, **1.21.8**, **1.21.10**, **1.21.11**, **26.1.2**, **26.2**, **26.3** e **26.4.1**. O jogo está em **português do Brasil e inglês**.
+Tem onze versões: **1.8.9**, **1.21.6**, **1.21.7**, **1.21.8**, **1.21.9**, **1.21.10**, **1.21.11**, **26.1.2**, **26.2**, **26.3** e **26.4.1**. O jogo está em **português do Brasil e inglês**.
 
 ### [⬇ Baixar](https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/latest) · [Site](https://vitorfelipetgm56-debug.github.io/azykaron-cliente-pvp/)
 
@@ -43,8 +43,9 @@ Quase tudo começa desligado. Você liga só o que quiser.
 
 - Editor de HUD: arraste, aumente, mude a cor ou esconda qualquer parte da tela, até os corações e a barra de itens
 - FPS, CPS, ping, teclas, armadura, poções, coordenadas e bússola na tela
-- 200 miras, com busca e favoritas
-- Mapa de treino com 15 quedas de MLG, bots de PvP parecidos com jogadores, parkour e barcos na lava (da 1.21.8 em diante)
+- 300 miras, com busca e favoritas
+- Barra de skins, no jogo e no launcher: guarde as suas e troque com um clique
+- Mapa de treino com 15 quedas de MLG, bots de PvP parecidos com jogadores, parkour e barcos na lava (da 1.21.6 em diante)
 - No treino, monte o seu inventário e o do bot, escolha totens, vida, rounds e arena, e aperte H para ver como se joga
 - Hitbox, círculo de alcance (hit range), zoom e claridade
 - Vida do oponente em 18 tipos e quantos golpes faltam
@@ -52,6 +53,8 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - Sem náusea, portal roxo e susto do guardião na tela, e lava mais limpa
 - Aviso de poção acabando, fôlego em segundos e dano da queda
 - Marca de acerto na mira, de onde veio o golpe, hora do crítico, sua vida em número e placar da luta
+- Som de crítico, animações 1.7 em todas as versões e curva da flecha nos seus mundos
+- Zoom com o botão e o nível que você quiser, cinco perfis com nome e o Vanilão, sem nada
 - Mira no F5 e no Freelook, e MouseDelayFix na 1.8.9
 - Esconder armadura: a sua, a dos outros ou as duas. Ela protege igual e só você vê assim
 - Limite de FPS à sua escolha, de 10 a 1000 ou sem limite
@@ -66,14 +69,15 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - Perfis que trocam sozinhos em cada servidor
 - Opções para deixar o jogo mais leve
 
-Da 1.21.8 em diante também dá para tirar a escuridão do Warden, e tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro, proteção para não soltar a espada sem querer, explicação dos encantamentos, dados do cavalo, calculadora no chat e mods de otimização, como Sodium e Lithium.
+Da 1.21.6 em diante também dá para tirar a escuridão do Warden, e tem minimapa, mapa-múndi, receitas, marcadores de lugar, tempo do escudo, cronômetro, proteção para não soltar a espada sem querer, explicação dos encantamentos, dados do cavalo, calculadora no chat e mods de otimização, como Sodium e Lithium.
 
 Na 1.8.9 também tem animações antigas, 26 resoluções, contador de blocos e uma tela de vídeo com mais opções.
 
 ![Tela inicial](imagens/inicio.png)
 ![Menu do jogo](imagens/menu.png)
 ![Editor de HUD](imagens/editor-hud.png)
-![As 200 miras](imagens/miras.png)
+![As 300 miras](imagens/miras.png)
+![Barra de skins](imagens/skins.png)
 ![Vida do oponente](imagens/vida.png)
 ![Mapa de treino](imagens/treino.png)
 ![Treino contra o bot](imagens/treino-bot.png)
