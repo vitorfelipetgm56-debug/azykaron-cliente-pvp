@@ -44,7 +44,8 @@ Quase tudo começa desligado. Você liga só o que quiser.
 - Editor de HUD: arraste, aumente, mude a cor ou esconda qualquer parte da tela, até os corações e a barra de itens
 - FPS, CPS, ping, teclas, armadura, poções, coordenadas e bússola na tela
 - 200 miras, com busca e favoritas
-- Mapa de treino com 15 quedas de MLG, bots de PvP e outros treinos (da 1.21.8 em diante)
+- Mapa de treino com 15 quedas de MLG, bots de PvP parecidos com jogadores, parkour e barcos na lava (da 1.21.8 em diante)
+- No treino, monte o seu inventário e o do bot, escolha totens, vida, rounds e arena, e aperte H para ver como se joga
 - Hitbox, círculo de alcance (hit range), zoom e claridade
 - Vida do oponente em 18 tipos e quantos golpes faltam
 - Força do golpe e do arco em volta da mira, em 11 tipos
@@ -76,6 +77,7 @@ Na 1.8.9 também tem animações antigas, 26 resoluções, contador de blocos e 
 ![Vida do oponente](imagens/vida.png)
 ![Mapa de treino](imagens/treino.png)
 ![Treino contra o bot](imagens/treino-bot.png)
+![Configurar cada modo do treino](imagens/treino-configurar.png)
 ![Círculo de alcance no chão](imagens/hit-range.png)
 ![Óculos, máscaras, bandanas, mochilas e bichinhos](imagens/cosmeticos.png)
 
