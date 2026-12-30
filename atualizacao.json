@@ -1,0 +1,18 @@
+{
+    "tag_name":  "v1.6",
+    "name":  "Azykaron Cliente 1.6.1",
+    "assets":  [
+                   {
+                       "name":  "Azykaron-1.6.exe",
+                       "size":  7282176,
+                       "digest":  "sha256:79286812f06d9e422d0c154700d8d09e3f562e489a89ce752be9f1fdf2302aa9",
+                       "browser_download_url":  "https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/download/v1.6/Azykaron-1.6.exe"
+                   },
+                   {
+                       "name":  "Azykaron-1.6-linux.tar.gz",
+                       "size":  6713970,
+                       "digest":  "sha256:3c97091196704bed4a8af4c9a54fac51991152a1e7485d0e970d9261185af133",
+                       "browser_download_url":  "https://github.com/vitorfelipetgm56-debug/azykaron-cliente-pvp/releases/download/v1.6/Azykaron-1.6-linux.tar.gz"
+                   }
+               ]
+}
